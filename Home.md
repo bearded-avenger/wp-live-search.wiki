@@ -1,1 +1,1 @@
-Welcome to the wp-live-search wiki!
+https://github.com/bearded-avenger/wp-live-search/wiki/How-to-Use
