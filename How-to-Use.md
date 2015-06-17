@@ -13,7 +13,7 @@ The text displayed in the input. Defaults to `Search...`.
 `results=""`  
 The text displayed for the results. Defaults to `entries found`.
 
-`target`  
+`target=""`  
 An optional target UL parent to send the search results to. Example `target="#someotherdiv"`.
 
 ---
