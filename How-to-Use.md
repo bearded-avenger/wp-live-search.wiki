@@ -4,7 +4,7 @@ Add the shortcode `[wp_live_search]` to a page or something. There's a few short
 `type=""`  
 Your choices are `posts` or `pages`. Defaults to `posts`. You can also pass `type,type` to search multiple post types. For example `type="recipes,books"`
 
-`multi=""`
+`multi=""`  
 By default this is turned off. Set this to true only if you're using multiple post types above.
 
 `placeholder=""`  
