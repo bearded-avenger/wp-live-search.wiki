@@ -1,1 +1,2 @@
-https://github.com/bearded-avenger/wp-live-search/wiki/How-to-Use
+## Documentation
+[http://bearded-avenger.github.io/wp-live-search/](http://bearded-avenger.github.io/wp-live-search/)
